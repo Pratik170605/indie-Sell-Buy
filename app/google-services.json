@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "469375762326",
+    "project_id": "indiesaleapp",
+    "storage_bucket": "indiesaleapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469375762326:android:ab59d7b1301b76d65d67b7",
+        "android_client_info": {
+          "package_name": "com.example.forsaleApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "469375762326-namil22db7738sfhvea5gbjhs2c0556b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCobhwQitYbQUr7725XL1mKTamPaGanKKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "469375762326-namil22db7738sfhvea5gbjhs2c0556b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
